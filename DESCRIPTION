@@ -1,0 +1,24 @@
+Package: CropAbandonmentESACCI
+Type: Analysis
+Title: Cropland Abandonment Identification from ESA CCI Land Cover Time Series
+Version: 2.0.0
+Date: 2026-05-08
+Authors@R: person("Wenzhe", "Jiao",
+                  email = "wenzhe.jiao@ag.tamu.edu",
+                  role = c("aut", "cre"))
+Description: Tile-based, parallel R workflow that identifies cropland
+    abandonment from the ESA CCI annual Land Cover product. A pixel is
+    flagged with year T when it was cropland in years T-1 and T and
+    non-cropland (excluding urban) in years T+1..T+PERSISTENCE. The
+    workflow runs in two passes (binary cropland mask, then full ESA
+    CCI classes) and mosaics the per-tile outputs into a single
+    GeoTIFF.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends:
+    R (>= 4.0.0)
+Imports:
+    terra (>= 1.7-0),
+    parallel
+URL: https://github.com/<your-username>/CropAbandonment-ESA-CCI
+BugReports: https://github.com/<your-username>/CropAbandonment-ESA-CCI/issues
